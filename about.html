@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Tee</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- back to to button start-->
+	<a href="#" id="scroll-top" class="back-to-top-btn"><i class="bi bi-arrow-up"></i></a>
+	<!-- back to to button end-->
+  
+
+<!-- Navbar (sit on top) -->
+<div class="w3-top">
+    <div class="w3-bar w3-purple w3-card" id="myNavbar">
+<a href="index.html"><img src="assets/images/g48.png"  alt="Photo of Me"  width="150" height="70"></a>
+      <!-- Right-sided navbar links -->
+        <div class="w3-right w3-hide-small ">
+          <a href="index.html" class="w3-bar-item w3-button">HOME</a>
+        <a href="about.html" class="w3-bar-item w3-button">ABOUT</a>
+        <a href="course.html" class="w3-bar-item w3-button">REGISTER</a>
+        <a href="membership.html" class="w3-bar-item w3-button">MEMBERSHIP</a>
+        <a href="event.html" class="w3-bar-item w3-button">EVENT</a>
+        <a href="contact.html" class="w3-bar-item w3-button">CONTACT</a>
+      </div>
+      <!-- Hide right-floated links on small screens and replace them with a menu icon -->
+  
+      <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sidebar on small screens when clicking the menu icon -->
+  <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close</a>
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button">HOME</a>
+    <a href="about.html" onclick="w3_close()" class="w3-bar-item w3-button">ABOUT</a>
+    <a href="course.html" onclick="w3_close()" class="w3-bar-item w3-button">REGISTER</a>
+    <a href="membership.html" onclick="w3_close()" class="w3-bar-item w3-button">MEMBERSHIP</a>
+    <a href="event.html" onclick="w3_close()" class="w3-bar-item w3-button">EVENT</a>
+    <a href="contact.html" onclick="w3_close()" class="w3-bar-item w3-button">CONTACT</a>
+  </nav>
+  <div class="w3-content w3-container "  style="padding-top:125px;" id="about">
+    <h3 class="w3-center">ABOUT</h3>
+    <!--<p class="w3-center"><em>I love Golf</em></p>-->
+    <h5>Founded in 2024, GREEN TEE Golf Club has a rich history of providing a top-notch
+       golfing experience. Our course, designed by renowned architect ARCHANA, 
+       has been a staple in the golfing community for decades.</h5>
+  
+       <div class="w3-row">
+        <div class="w3-col m6 w3-center w3-padding-large">
+          <img src="assets/images/g30.jpg" class="w3-round w3-image  " alt="Photo of Me" width="700" height="333">
+        </div>
+      <!-- Hide this text on small devices -->
+      <div class="w3-col m6  w3-padding-large">
+        <h5>At Green Tee Golf Club, our mission is to offer an unparalleled golfing 
+          experience while fostering a welcoming and inclusive environment for all our members and guests.</h5>
+          <h5>At Green Tee Golf Club, our mission is to deliver an exceptional golfing experience while fostering a 
+            vibrant, inclusive community. We are dedicated to maintaining the highest standards of course conditions, 
+            providing outstanding facilities.</h5>
+      </div>
+      </div>
+</div>
+      <div class="w3-container w3-yellow w3-padding-14">
+        <div class="w3-row-padding">
+          <div class="w3-col m6">
+            <h3>Our Green Tee</h3>
+          <img class="w3-image w3-round-large" src="assets/images/g14.jpg" alt="Buildings" width="350" height="70">
+          </div>
+          <div class="w3-col m6">
+            <p class="w3-wide">Club Numbers</p>
+            <div class="w3-grey">
+              <div class="w3-container w3-dark-grey w3-center" style="width:90%">95%</div>
+            </div>
+            <p class="w3-wide">Training Numbers</p>
+            <div class="w3-grey">
+              <div class="w3-container w3-dark-grey w3-center" style="width:85%">85%</div>
+            </div>
+            <p class="w3-wide">Trainer</p>
+            <div class="w3-grey">
+              <div class="w3-container w3-dark-grey w3-center" style="width:75%">60%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid -->
+  <div class="w3-row w3-container" style="padding-bottom: 40px;">
+    <div class="w3-center w3-padding-24">
+      <span class="w3-xlarge w3-bottombar w3-border-dark-grey w3-padding-16">Our Awards</span>
+    </div>
+    <div class="w3-col l3 m6 w3-light-grey w3-container w3-padding-16">
+      <h3>Best Golf Course Design Award</h3>
+      <img src="assets/images/g35.jpg" class="w3-round w3-image  " alt="Photo of Me" width="500" height="333">
+      <p>Over the years, Green Tee Golf Club has been honored with numerous awards that reflect our commitment to 
+        excellenceOver the years ,due to managed by Archana great support.</p>
+    </div>
+
+    <div class="w3-col l3 m6 w3-grey w3-container w3-padding-16">
+      <h3>Innovative Golf Facility Award</h3>
+      <img src="assets/images/g37.jpg" class="w3-round w3-image  " alt="Photo of Me" width="500" height="333">
+      <p>Our efforts to preserve and enhance the natural beauty of our course have earned us the Environmental 
+        Excellence Award from Environmental Organization,our sustainable practices.</p>
+        </div>
+
+    <div class="w3-col l3 m6 w3-dark-grey w3-container w3-padding-16">
+      <h3>Excellence in Course Maintenance Award</h3>
+      <img src="assets/images/g38.jpg" class="w3-round w3-image  " alt="Photo of Me" width="500" height="333">
+      <p>Our clubhouse is more than just a place to unwind after a round of golf; it's a hub of activity and 
+        relaxation. We're proud to have received the Best Clubhouse Experience award </p>
+    </div>
+
+    <div class="w3-col l3 m6 w3-black w3-container w3-padding-16">
+      <h3>Outstanding Service & Hospitality Award</h3>
+      <img src="assets/images/g39.jpg" class="w3-round w3-image  " alt="Photo of Me" width="500" height="333">
+      <p>Recognized for our exceptional facilities and event planning services, [Golf Club Name] has been named 
+        the Top Corporate Golf Event Venue by Organization,We excel in hosting successful.</p>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="w3-container w3-padding-32 w3-purple">  
+    <div class="w3-row-padding">
+      <div class="w3-third" >
+        <h3><a href="#home"><img src="assets/images/g48.png"  alt="Photo of Me"  width="150" height="100"></a></h3>
+        <p>In golf as in life, it is the follow-through that makes the difference.</p>      
+      </div>
+      
+      <div class="w3-third" >
+        <h3>Links</h3>
+        <ul  class="w3-ul">
+          <li class=" w3-hover-black"  style="padding: 0%;" >
+            <a href="index.html" class="link-1" style="text-decoration:none">Home</a>
+  </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="about.html" style="text-decoration:none">About</a>
+          </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="course.html" style="text-decoration:none">Register</a>
+          </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="membership.html" style="text-decoration:none">Membership</a>
+          </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="event.html" style="text-decoration:none">Event</a>
+          </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="contact.html" style="text-decoration:none">Contact</a>
+           
+          </li>
+           
+        </ul>
+      </div>
+
+      <div class="w3-third" >
+        <h3>NEWSLETTER</h3>
+  <form  action="" method="POST">
+  <div class="subscribe-form position-relative w3-padding-16">
+    <input type="email"  placeholder="Your Email Here" name="email" id="email">
+    <button class="subscribe-form-icon" type="submit" name="newsletter" id="newsletter">
+      <svg width="15" height="14" viewBox="0 0- 15 14" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M13.6875 7.71875L8.6875 12.7188C8.3125 13.125 7.65625 13.125 7.28125 12.7188C6.875 12.3438 6.875 11.6875 7.28125 11.3125L10.5625 8H1C0.4375 8 0 7.5625 0 7C0 6.46875 0.4375 6 1 6H10.5625L7.28125 2.71875C6.875 2.34375 6.875 1.6875 7.28125 1.3125C7.65625 0.90625 8.3125 0.90625 8.6875 1.3125L13.6875 6.3125C14.0938 6.6875 14.0938 7.34375 13.6875 7.71875Z"
+          fill="currentColor">
+        </path>
+      </svg>
+    </button>
+  </div>
+  <div class="w3-xlarge w3-section w3-padding-16">
+    
+    <span class="w3-tag w3-black w3-margin-bottom"><a href="https://www.facebook.com/" target ="_blank"><i class="fa fa-facebook"></i></a></span>
+    <!---  <a href="https://www.youtube.com/" target ="_blank" class="youtube-icon"><i class="fab fa-youtube"></i></a>-->
+    <span class="w3-tag w3-black w3-margin-bottom"><a href="https://x.com/" target ="_blank"><i class="fa fa-twitter"></i></a></span>
+    <span class="w3-tag w3-black w3-margin-bottom"><a href="https://www.linkedin.com/" target ="_blank"><i class="fa fa-linkedin" ></i></a></span>
+      <span class="w3-tag w3-black w3-margin-bottom"><a href="https://www.instagram.com/" target ="_blank"><i class="fa fa-instagram"></i></a></span>
+
+  </div>
+  <!--<span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">New York</span>--> 
+      </div>
+    </div>
+  </footer>
+  
+  <div class="w3-black w3-center w3-padding-24">© Copyright 2024, All Rights Reserved.| Created By  <a href="index.html" style="color: yellow; text-decoration: none;">Archana</a></div>
+
+  <div class="floating">
+    <div class="buttons">
+  <a href="https://t.me/" class ="telegram-button" target ="_blank">
+    <i class ="fa-brands fa-telegram"></i>
+  </a>
+        <a href="tel:9933363507" class="call-button" style="font-size: 30px;">
+            <i class="fa fa-phone"></i>
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=9933363507" class="whatsapp-button" style="font-size: 40px;" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+</div>
+
+<script>
+// Toggle between showing and hiding the sidebar when clicking the menu icon
+  var mySidebar = document.getElementById("mySidebar");
+  
+  function w3_open() {
+    if (mySidebar.style.display === 'block') {
+      mySidebar.style.display = 'none';
+    } else {
+      mySidebar.style.display = 'block';
+    }
+  }
+  
+  // Close the sidebar with the close button
+  function w3_close() {
+      mySidebar.style.display = "none";
+  }
+  </script>
+  
+  
+  </body>
+  </html>

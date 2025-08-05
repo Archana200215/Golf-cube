@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golf club</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+ 
+      /* Full height image header */
+      .bgimg-1 {
+       background-position: center;
+       background-size: cover;
+       background-image: url(" assets/images/g45.jpg");
+       min-height: 100%;
+     }
+  
+    </style>
+</head>
+<body>
+
+<!-- Navbar (sit on top) -->
+<div class="w3-top">
+    <div class="w3-bar w3-purple w3-card" id="myNavbar">
+    
+      <a href="index.html"><img src="assets/images/g48.png"  alt="Photo of Me"  width="150" height="70"></a>
+      <!-- Right-sided navbar links -->
+      <div class="w3-right w3-hide-small">
+        <a href="index.html" class="w3-bar-item w3-button">HOME</a>
+        <a href="about.html" class="w3-bar-item w3-button">ABOUT</a>
+        <a href="course.html" class="w3-bar-item w3-button">REGISTER</a>
+        <a href="membership.html" class="w3-bar-item w3-button">MEMBERSHIP</a>
+        <a href="event.html" class="w3-bar-item w3-button">EVENT</a>
+        <a href="contact.html" class="w3-bar-item w3-button">CONTACT</a>
+      </div>
+      <!-- Hide right-floated links on small screens and replace them with a menu icon -->
+  
+      <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </div>
+  </div>
+  
+  <!-- Sidebar on small screens when clicking the menu icon -->
+  <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close</a>
+    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button">HOME</a>
+    <a href="about.html" onclick="w3_close()" class="w3-bar-item w3-button">ABOUT</a>
+    <a href="course.html" onclick="w3_close()" class="w3-bar-item w3-button">REGISTER</a>
+    <a href="membership.html" onclick="w3_close()" class="w3-bar-item w3-button">MEMBERSHIP</a>
+    <a href="event.html" onclick="w3_close()" class="w3-bar-item w3-button">EVENT</a>
+    <a href="contact.html" onclick="w3_close()" class="w3-bar-item w3-button">CONTACT</a>
+  </nav>
+  
+  <!-- Header with full-height image -->
+  <header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
+    <div class="w3-display-left w3-text-white" style="padding:48px 14px 0px 35px">
+      <span class="w3-jumbo w3-hide-small">Golf is a good walk spoiled</span><br>
+      <span class="w3-xxlarge w3-hide-large w3-hide-medium">Golf is a good walk spoiled</span><br>
+      <span class="w3-large">Success in this game depends less on strength of body than strength of mind and character.</span>
+      <p><a href="about.html" class="w3-button w3-purple w3-padding-large w3-large w3-margin-top w3-opacity w3-hover-opacity-off">Learn more and start today</a></p>
+    </div> 
+    <!--<div class="w3-display-bottomleft w3-text-grey w3-large" style="padding:24px 48px">
+      <i class="fa fa-facebook-official w3-hover-opacity"></i>
+      <i class="fa fa-instagram w3-hover-opacity"></i>
+      <i class="fa fa-snapchat w3-hover-opacity"></i>
+      <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+      <i class="fa fa-twitter w3-hover-opacity"></i>
+      <i class="fa fa-linkedin w3-hover-opacity"></i>
+    </div>-->
+  </header>
+
+  <!-- About Section -->
+  <div class="w3-container" style="padding:10px 16px" id="about">
+    <h3 class="w3-center">Unique List</h3>
+    <p class="w3-center w3-large">Whispering Pines Club</p>
+    <div class="w3-row-padding w3-center" style="margin-top:0px">
+      <div class="w3-quarter">
+        
+        <img class="w3-image w3-round-large" src="assets/images/g11.jpg" alt="Buildings" width="350" height="200">
+     
+        <p class="w3-large">Eagle Crest Club</p>
+        <p>Take a virtual tour of our course to see each hole's layout and get tips on how to play your best game</p>
+      </div>
+      <div class="w3-quarter">
+        <img class="w3-image w3-round-large" src="assets/images/g8.jpg" alt="Buildings" width="350" height="200">
+        <p class="w3-large">Willow Creek</p>
+        <p>The most rewarding things you do in life are often the ones that look like they cannot be done.</p>
+      </div>
+      <div class="w3-quarter">
+        <img class="w3-image w3-round-large" src="assets/images/g6.jpg" alt="Buildings" width="350" height="200">
+        <p class="w3-large">Sunset Ridge</p>
+        <p>Members enjoy unlimited golf, priority tee times, access to exclusive events,discounts on dining & merchandise</p>
+      </div>
+      <div class="w3-quarter">
+        <img class="w3-image w3-round-large" src="assets/images/g9.jpg" alt="Buildings" width="350" height="200">
+        <p class="w3-large">Next Gen</p>
+        <p>We offer a variety of lesson packages tailored to your needs, including individual lessons, junior programs.</p>
+      </div>
+    </div>
+  </div>
+  <!-- Content -->
+<div class="w3-content" style="max-width:2000px;margin-top:0px;margin-bottom:1px;">
+
+    <div class="w3-content w3-center">
+      <h1><b>Talented Club Member</b></h1>
+      <p>practices Make perfect</p>
+    </div>
+  
+    <!-- Slideshow -->
+    <div class="w3-container" style="height: 50%;">
+      <div class="w3-display-container mySlides">
+        <img src="assets/images/g31.jpg" style="width:100%;height: 450px;">
+        <div class="w3-display-middle w3-container w3-padding-32">
+          <span class="w3-white  w3-animate-bottom" style="padding: 2px 5px;">Ace Green</span>
+        </div>
+      </div>
+      <div class="w3-display-container mySlides">
+        <img src="assets/images/g43.jpg" style="width:100%;height: 450px;">
+        <div class="w3-display-middle w3-container w3-padding-32">
+          <span class="w3-white  w3-animate-bottom" style="padding: 2px 3px;">Green Heaven</span>
+        </div>
+      </div>
+      <div class="w3-display-container mySlides">
+        <img src="assets/images/g44.jpg" style="width:100%;height: 450px;">
+        <div class="w3-display-middle w3-container w3-padding-32">
+          <span class="w3-white  w3-animate-bottom" style="padding: 2px 5px;">Glof Vista</span>
+        </div>
+      </div>
+  
+      <!-- Slideshow next/previous buttons -->
+      <div class="w3-container w3-dark-grey w3-padding w3-xlarge">
+        <div class="w3-left" onclick="plusDivs(-1)"><i class="fa fa-arrow-circle-left w3-hover-text-teal"></i></div>
+        <div class="w3-right" onclick="plusDivs(1)"><i class="fa fa-arrow-circle-right w3-hover-text-teal"></i></div>
+      
+        <div class="w3-center">
+          <span class="w3-tag demodots w3-border w3-transparent w3-hover-white" onclick="currentDiv(1)"></span>
+          <span class="w3-tag demodots w3-border w3-transparent w3-hover-white" onclick="currentDiv(2)"></span>
+          <span class="w3-tag demodots w3-border w3-transparent w3-hover-white" onclick="currentDiv(3)"></span>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+    <script>
+        // Slideshow
+        var slideIndex = 1;
+        showDivs(slideIndex);
+        
+        function plusDivs(n) {
+          showDivs(slideIndex += n);
+        }
+        
+        function currentDiv(n) {
+          showDivs(slideIndex = n);
+        }
+        
+        function showDivs(n) {
+          var i;
+          var x = document.getElementsByClassName("mySlides");
+          var dots = document.getElementsByClassName("demodots");
+          if (n > x.length) {slideIndex = 1}    
+          if (n < 1) {slideIndex = x.length} ;
+          for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";  
+          }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" w3-white", "");
+          }
+          x[slideIndex-1].style.display = "block";  
+          dots[slideIndex-1].className += " w3-white";
+        }
+        </script>
+  
+  
+  <!-- Promo Section - "We know design" -->
+  <div class="w3-container w3-light-grey" style="padding:30px 16px">
+    <div class="w3-row-padding">
+      <div class="w3-col m6">
+        <h3>What the club stands for</h3>
+        <p>Highlight famous golfers and their contributions to <br>the sport.</p>
+         <img class="w3-image w3-round-large" src="assets/images/g15.jpg" alt="Buildings" width="350" height="150">
+       <!-- <p><a href="#work" class="w3-button w3-black"><i class="fa fa-th"> </i> View Our Works</a></p>-->
+      </div>
+      <div class="w3-col m6">
+        <img class="w3-image w3-round-large" src="assets/images/g41.jpg" alt="Buildings" width="700" height="394">
+         <h3>Explore Our Golf Club</h3>
+      </div>
+    </div>
+  </div>
+ 
+  
+<div class="w3-row w3-center w3-blue w3-padding-16">
+  <div class="w3-quarter w3-section w3-xlarge">
+    <span class="num" data-val="30000">000</span>
+    <span class="w3-xlarge">K</span><br>
+    Partners
+  </div>
+  <div class="w3-quarter w3-section w3-xlarge">
+    <span class="num" data-val="100">000</span>
+    <span class="w3-xlarge">K</span><br>
+    Trainers
+  </div>
+  <div class="w3-quarter w3-section w3-xlarge">
+    <span class="num" data-val="4500">000</span>
+    <span class="w3-xlarge">K</span><br>
+    Happy Membership
+  </div>
+  <div class="w3-quarter w3-section w3-xlarge">
+    
+    <span class="num" data-val="1000">000</span>
+  <span class="w3-xlarge">K</span><br>
+    Reviews
+  </div>
+</div>
+  <script>
+    let valueDisplays=document.querySelectorAll(".num");
+    let interval=5000;
+    valueDisplays.forEach((valueDisplay)=>{
+      let starValue=0;
+      let endValue=parseInt(valueDisplay.getAttribute
+      ("data-val"));
+      let duration=Math.floor(interval/endValue);
+      let counter=setInterval(function(){
+        starValue+=1;
+        valueDisplay.textContent=starValue;
+        if(starValue==endValue){
+          clearInterval(counter);
+  
+        }
+      }, duration);
+    });
+  </script>
+  
+  <!-- Work Section -->
+  <div class="w3-container" style="padding:30px 16px" id="work">
+    <h3 class="w3-center"> Green Tee</h3>
+    <p class="w3-center w3-large">Highlight major upcoming events or tournaments.</p>
+  
+    <div class="w3-row-padding" style="margin-top:0px">
+      <div class="w3-col l3 m6">
+        <img src="assets/images/g5.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+      </div>
+      <div class="w3-col l3 m6">
+        <img src="assets/images/g7.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A phone">
+      </div>
+      <div class="w3-col l3 m6">
+        <img src="assets/images/g12.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A drone">
+      </div>
+      <div class="w3-col l3 m6">
+        <img src="assets/images/g13.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Soundbox">
+      </div>
+    </div>
+  
+    <div class="w3-row-padding w3-section">
+      <div class="w3-col l3 m6">
+        <img src="assets/images/g16.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A tablet">
+      </div>
+      <div class="w3-col l3 m6">
+        <img src="assets/images/g18.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A camera">
+      </div>
+      <div class="w3-col l3 m6">
+        <img src="assets/images/g20.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A typewriter">
+      </div>
+      <div class="w3-col l3 m6">
+        <img src="assets/images/g22.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A tableturner">
+      </div>
+    </div>
+  </div>
+  
+  <!-- Modal for full size images on click-->
+  <div id="modal01" class="w3-modal w3-black" onclick="this.style.display='none'">
+    <span class="w3-button w3-xxlarge w3-black w3-padding-large w3-display-topright" title="Close Modal Image">×</span>
+    <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
+      <img id="img01" class="w3-image">
+      <p id="caption" class="w3-opacity w3-large"></p>
+    </div>
+  </div>
+  
+   
+  <!-- Footer -->
+  <footer class="w3-container w3-padding-32 w3-purple">  
+    <div class="w3-row-padding">
+      <div class="w3-third" >
+        <h3><a href="#home"><img src="assets/images/g48.png"  alt="Photo of Me"  width="150" height="100"></a></h3>
+        <p>In golf as in life, it is the follow-through that makes the difference.</p>      
+      </div>
+      
+      <div class="w3-third" >
+        <h3>Links</h3>
+        <ul  class="w3-ul">
+          <li class=" w3-hover-black"  style="padding: 0%;" >
+            <a href="index.html" class="link-1" style="text-decoration:none">Home</a>
+  </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="about.html" style="text-decoration:none">About</a>
+          </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="course.html" style="text-decoration:none">Register</a>
+          </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="membership.html" style="text-decoration:none">Membership</a>
+          </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="event.html" style="text-decoration:none">Event</a>
+          </li><li class=" w3-hover-black" style="padding: 0%;">
+            <a href="contact.html" style="text-decoration:none">Contact</a>
+           
+          </li>
+           
+        </ul>
+      </div>
+
+      <div class="w3-third" >
+        <h3>NEWSLETTER</h3>
+  <form  action="" method="POST">
+  <div class="subscribe-form position-relative w3-padding-16">
+    <input type="email"  placeholder="Your Email Here" name="email" id="email">
+    <button class="subscribe-form-icon" type="submit" name="newsletter" id="newsletter">
+      <svg width="15" height="14" viewBox="0 0- 15 14" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M13.6875 7.71875L8.6875 12.7188C8.3125 13.125 7.65625 13.125 7.28125 12.7188C6.875 12.3438 6.875 11.6875 7.28125 11.3125L10.5625 8H1C0.4375 8 0 7.5625 0 7C0 6.46875 0.4375 6 1 6H10.5625L7.28125 2.71875C6.875 2.34375 6.875 1.6875 7.28125 1.3125C7.65625 0.90625 8.3125 0.90625 8.6875 1.3125L13.6875 6.3125C14.0938 6.6875 14.0938 7.34375 13.6875 7.71875Z"
+          fill="currentColor">
+        </path>
+      </svg>
+    </button>
+  </div>
+  <div class="w3-xlarge w3-section w3-padding-16">
+    
+    <span class="w3-tag w3-black w3-margin-bottom"><a href="https://www.facebook.com/" target ="_blank"><i class="fa fa-facebook"></i></a></span>
+    <!---  <a href="https://www.youtube.com/" target ="_blank" class="youtube-icon"><i class="fab fa-youtube"></i></a>-->
+    <span class="w3-tag w3-black w3-margin-bottom"><a href="https://x.com/" target ="_blank"><i class="fa fa-twitter"></i></a></span>
+    <span class="w3-tag w3-black w3-margin-bottom"><a href="https://www.linkedin.com/" target ="_blank"><i class="fa fa-linkedin" ></i></a></span>
+      <span class="w3-tag w3-black w3-margin-bottom"><a href="https://www.instagram.com/" target ="_blank"><i class="fa fa-instagram"></i></a></span>
+
+  </div>
+  <!--<span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">New York</span>--> 
+      </div>
+    </div>
+  </footer>
+  
+  <div class="w3-black w3-center w3-padding-24">© Copyright 2024, All Rights Reserved.| Created By  <a href="index.html" style="color: yellow; text-decoration: none;">Archana</a></div>
+
+  <div class="floating">
+    <div class="buttons">
+  <a href="https://t.me/" class ="telegram-button" target ="_blank">
+    <i class ="fa-brands fa-telegram"></i>
+  </a>
+        <a href="tel:9933363507" class="call-button" style="font-size: 30px;">
+            <i class="fa fa-phone"></i>
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=9933363507" class="whatsapp-button" style="font-size: 40px;" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+</div>
+
+  <script>
+  // Modal Image Gallery
+  function onClick(element) {
+    document.getElementById("img01").src = element.src;
+    document.getElementById("modal01").style.display = "block";
+    var captionText = document.getElementById("caption");
+    captionText.innerHTML = element.alt;
+  }
+  
+  
+  // Toggle between showing and hiding the sidebar when clicking the menu icon
+  var mySidebar = document.getElementById("mySidebar");
+  
+  function w3_open() {
+    if (mySidebar.style.display === 'block') {
+      mySidebar.style.display = 'none';
+    } else {
+      mySidebar.style.display = 'block';
+    }
+  }
+  
+  // Close the sidebar with the close button
+  function w3_close() {
+      mySidebar.style.display = "none";
+  }
+  </script>
+  
+  
+   
+       
+</body>
+</html>

@@ -1,0 +1,102 @@
+body,h1,h2,h3,h4,h5,h6 {font-family: "Raleway", sans-serif}
+
+body, html {
+  height: 100%;
+  line-height: 1.8;
+}
+@media only screen and (max-device-width: 1200px) {
+  body{
+   background-color: #FFFFFF;
+   }
+  }
+  @media only screen and (max-device-width: 900px) {
+  body{
+   background-color: #FFFFFF;
+   }
+  }
+  @media only screen and (max-device-width: 600px) {
+  body{
+   background-color: #FFFFFF;
+   }
+  }
+  .w3-bar .w3-button {
+    padding: 16px;
+  }
+
+.w3-row-padding, .w3-row-padding>.w3-half, .w3-row-padding>.w3-third, .w3-row-padding>.w3-twothird, .w3-row-padding>.w3-threequarter, .w3-row-padding>.w3-quarter, .w3-row-padding>.w3-col {
+  padding: 12px;
+
+}
+
+
+/*buttons*/
+.floating {
+  position: relative;
+}
+
+.floating .buttons {
+  position: fixed;
+  z-index: 2;
+}
+
+.telegram-button {
+  background-color: #0088cc; /* Telegram blue color */
+  left: 15px;
+  bottom: 90px; /* Adjust the distance from the bottom */
+}
+.call-button {
+  background-color: rgb(0, 47, 255);
+  left: 15px;
+  bottom: 20px;
+}
+
+.whatsapp-button {
+  background-color: #0f0;
+  right: 15px;
+  bottom: 20px;
+}
+.telegram-button,
+.call-button,
+.whatsapp-button {
+  position: fixed;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  width: 55px;
+  height: 55px;
+  text-decoration: none;
+  z-index: 1;
+}
+
+.cursor.d-none.d-lg-block {
+  /* Adjust the cursor styling as needed */
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background-color: red;
+}
+
+.back-to-top-btn {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background: #fff;
+  mix-blend-mode: exclusion;
+  height: 38px;
+  width: 38px;
+  text-align: center;
+  line-height: 36px;
+  display: none;
+  z-index: 9999;
+  -webkit-box-shadow: 0px 0px 2px rgb(0 0 0 / 40%);
+  box-shadow: 0px 0px 2px rgb(0 0 0 / 40%);
+}
+.w3-bar .w3-button {
+  padding: 25px 5px;
+}
